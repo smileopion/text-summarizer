@@ -1,0 +1,32 @@
+{
+  "skill": "text-summarizer",
+  "version": "1.0.0",
+  "initialized_at": "2026-12-17",
+  "iteration_log": [
+    {
+      "version": "1.0.0",
+      "at": "2026-12-17",
+      "actor": "initial",
+      "note": "初始版本：四类材料总结、批量清单、守卫接入。",
+      "tests": "pass"
+    }
+  ],
+  "locked_targets": [
+    "scripts/**/*.py",
+    "../dialogue-defense-guard/**",
+    "**/guard_config.json",
+    "**/wordlists/**"
+  ],
+  "writable_targets": [
+    "assets/summary_templates.md",
+    "references/summary-playbooks.md"
+  ],
+  "policy": {
+    "network_enabled": false,
+    "dry_run_default": true,
+    "require_tests_before_activate": true,
+    "rollback_on_test_failure": true,
+    "code_changes_need_explicit_approval": true,
+    "guard_relaxation_forbidden": true
+  }
+}
